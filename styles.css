@@ -1,0 +1,101 @@
+:root{
+--bg:#0b0f14;--panel:#11161d;--ink:#e9edf3;--muted:#a8b3c5;--brand:#06c755;--brand-ink:#0c3b1e;--primary:#3ea2ff;--accent:#ffd966;
+--br:18px;--br-lg:28px;--shadow:0 10px 30px rgba(0,0,0,.3);--w:clamp(960px, 86vw, 1160px);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.7}
+img{max-width:100%;display:block;border-radius:var(--br)}
+.container{width:var(--w);margin-inline:auto;padding-inline:16px}
+.center{text-align:center}
+.mt-24{margin-top:24px}
+.mt-8{margin-top:8px}
+.small{font-size:12px;color:var(--muted)}
+
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:40;background:rgba(11,15,20,.6);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid #1b2330}
+.header-inner{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+.logo img{height:28px}
+.site-nav .nav-toggle{display:none;background:none;border:none;color:var(--ink);font-size:28px}
+.nav-list{display:flex;gap:18px;align-items:center;list-style:none;margin:0;padding:0}
+.nav-list a{color:var(--ink);text-decoration:none;padding:8px 10px;border-radius:12px}
+.nav-list a:hover{background:#16202e}
+
+
+/* Buttons */
+.btn{display:inline-block;padding:14px 20px;border-radius:999px;text-decoration:none;font-weight:700;transition:.2s;box-shadow:var(--shadow)}
+.btn--primary{background:var(--primary);color:#07131f}
+.btn--line{background:var(--brand);color:#001d0e}
+.btn--xl{font-size:20px;padding:18px 28px}
+.btn:hover{transform:translateY(-1px)}
+.pulse{animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(6,199,85,.6)}70%{box-shadow:0 0 0 22px rgba(6,199,85,0)}100%{box-shadow:0 0 0 0 rgba(6,199,85,0)}}
+
+
+/* Hero */
+.hero {
+  position: relative;
+  isolation: isolate;
+}
+.hero img {
+  width: 100%;
+  height: 56vh;
+  object-fit: cover;
+  border-radius: 0;
+}
+.hero__content {
+  position: relative;
+  margin-top: -140px;
+  z-index: 1;
+}
+.hero h1 {
+  font-size: clamp(28px,4vw,44px);
+  line-height: 1.2;
+  margin: 0 0 12px;
+  color: #030000; /* 白で視認性UP */
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7); /* 影を付けて背景に埋もれないように */
+}
+.hero h1 .hi {
+  background: var(--accent);
+  color: #111827; /* ダークグレーで強調 */
+  padding: 0 8px;
+  border-radius: 10px;
+}
+.hero__sub {
+  color: #000102; /* 明るめのグレー */
+  margin: 0 0 18px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6); /* こちらもシャドウ追加 */
+}
+.badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+}
+.badges li {
+  border: 1px solid #233047;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #b8c1d4;
+}
+.cta-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.trust {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #b8c1d4;
+}
+
+
+/* Sections */
+.section{padding:72px 0}
+.section--alt{background:linear-gradient(180deg,#0b0f14,#0e141d)}
+.section__head h2{font-size:clamp(24px,3.2vw,32px);margin:0 0 6px}
+.section__head p{color:var(--muted);margin:0 0 18px}
